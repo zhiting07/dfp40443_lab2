@@ -23,7 +23,7 @@ function get_workshops(): array
         [
             'code' => 'BKL03',
             'title' => 'Bootstrap Responsif',
-            'hours' => 4,
+            'hours' => 5,
             'fee' => 45.50
         ]
     ];
