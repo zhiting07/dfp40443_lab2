@@ -30,6 +30,10 @@ $workshops = get_workshops();
                         <td><?= format_ringgit($w['fee']) ?></td>
                     </tr>
                     <?php endforeach; ?>
+                    <tr>
+                        <th colspan="3">Jumlah Keseluruhan</th>
+                        <th><?= format_ringgit(total_fee($workshops)) ?></th>
+                    </tr>
                 </tbody>
             </table>
         </div>

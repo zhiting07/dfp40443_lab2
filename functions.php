@@ -27,12 +27,15 @@ function get_workshops(): array
             'fee' => 45.50
         ]
     ];
-    function total_fee(array $workshops): float
-    {
-        $total = 0;
-        foreach ($workshops as $w) {
-            $total += $w['fee'];
-        }
-        return $total;
+}
+
+function total_fee(array $workshops): float
+{
+    $total = 0;
+
+    foreach ($workshops as $w) {
+        $total += $w['fee'];
     }
+
+    return $total;
 }
